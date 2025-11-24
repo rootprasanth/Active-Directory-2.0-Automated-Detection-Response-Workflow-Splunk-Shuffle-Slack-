@@ -1,0 +1,1 @@
+# Active-Directory-2.0-Automated-Detection-Response-Workflow-Splunk-Shuffle-Slack-
